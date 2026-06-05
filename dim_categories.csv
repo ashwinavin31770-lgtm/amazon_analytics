@@ -1,0 +1,11 @@
+category_id,category_name,parent_id
+1,Electronics,
+2,Smartphones,1.0
+3,Laptops,1.0
+4,Clothing,
+5,Men's Fashion,4.0
+6,Women's Fashion,4.0
+7,Home & Kitchen,
+8,Appliances,7.0
+9,Books,
+10,Sports & Fitness,

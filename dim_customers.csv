@@ -1,0 +1,501 @@
+customer_id,customer_name,email,phone,segment,city,state,country,registration_date,last_purchase_date,total_orders,total_spent,lifetime_value,churn_probability
+CUST0001,Customer_1,customer1@example.com,9210053353,Premium,Lucknow,Uttar Pradesh,India,2022-04-25,2022-05-20,18,61600.52,73920.62,0.1395
+CUST0002,Customer_2,customer2@example.com,9200604502,Regular,Lucknow,Uttar Pradesh,India,2024-01-29,2024-06-16,6,147827.88,177393.46,0.0318
+CUST0003,Customer_3,customer3@example.com,9797808098,Premium,Hyderabad,Telangana,India,2022-08-27,2024-01-26,39,7120.72,8544.86,0.1988
+CUST0004,Customer_4,customer4@example.com,9106977991,Regular,Bhopal,Madhya Pradesh,India,2023-07-13,2024-02-12,15,112577.66,135093.19,0.2782
+CUST0005,Customer_5,customer5@example.com,9919795579,Premium,Bengaluru,Karnataka,India,2023-12-16,2024-04-02,22,69828.9,83794.68,0.2153
+CUST0006,Customer_6,customer6@example.com,9748245888,At-Risk,Kolkata,West Bengal,India,2022-04-15,2022-07-18,25,24630.74,29556.89,0.8475
+CUST0007,Customer_7,customer7@example.com,9506448196,At-Risk,Chennai,Tamil Nadu,India,2024-04-06,2024-04-11,30,134288.91,161146.69,0.9731
+CUST0008,Customer_8,customer8@example.com,9306468299,Premium,Delhi,Delhi,India,2023-07-20,2023-12-17,40,221420.21,265704.25,0.3616
+CUST0009,Customer_9,customer9@example.com,9349957310,At-Risk,Bhopal,Madhya Pradesh,India,2022-03-13,2022-04-28,15,193380.55,232056.66,0.9852
+CUST0010,Customer_10,customer10@example.com,9497478786,Premium,Delhi,Delhi,India,2023-01-25,2023-11-05,30,159103.27,190923.92,0.3648
+CUST0011,Customer_11,customer11@example.com,9176667861,Premium,Kolkata,West Bengal,India,2022-08-03,2024-06-19,18,175604.17,210725.0,0.6835
+CUST0012,Customer_12,customer12@example.com,9507437181,Premium,Surat,Gujarat,India,2023-10-13,2024-01-08,35,182417.14,218900.57,0.1634
+CUST0013,Customer_13,customer13@example.com,9345938494,At-Risk,Chennai,Tamil Nadu,India,2023-10-18,2024-02-07,21,210791.55,252949.86,0.776
+CUST0014,Customer_14,customer14@example.com,9709004943,Premium,Mumbai,Maharashtra,India,2024-04-04,2024-05-14,26,67301.35,80761.62,0.211
+CUST0015,Customer_15,customer15@example.com,9592688426,At-Risk,Bhopal,Madhya Pradesh,India,2022-11-19,2023-06-24,32,99210.16,119052.19,0.9145
+CUST0016,Customer_16,customer16@example.com,9902099969,Premium,Bengaluru,Karnataka,India,2022-09-29,2023-02-18,16,186374.75,223649.7,0.539
+CUST0017,Customer_17,customer17@example.com,9248532577,Premium,Surat,Gujarat,India,2023-03-15,2024-06-16,38,100150.43,120180.52,0.2193
+CUST0018,Customer_18,customer18@example.com,9271779360,New,Jaipur,Rajasthan,India,2023-05-21,2023-07-06,4,215345.18,258414.22,0.1528
+CUST0019,Customer_19,customer19@example.com,9602564736,New,Lucknow,Uttar Pradesh,India,2023-03-09,2024-01-08,5,96499.44,115799.33,0.5959
+CUST0020,Customer_20,customer20@example.com,9676567501,New,Jaipur,Rajasthan,India,2022-09-15,2024-04-03,1,170230.71,204276.85,0.1146
+CUST0021,Customer_21,customer21@example.com,9587182120,Premium,Chennai,Tamil Nadu,India,2024-02-27,2024-05-19,22,28332.27,33998.72,0.4348
+CUST0022,Customer_22,customer22@example.com,9214257751,Premium,Mumbai,Maharashtra,India,2024-01-10,2024-03-17,33,190609.57,228731.48,0.5077
+CUST0023,Customer_23,customer23@example.com,9273461957,Premium,Lucknow,Uttar Pradesh,India,2022-11-02,2024-04-04,39,50128.32,60153.98,0.3739
+CUST0024,Customer_24,customer24@example.com,9220117054,New,Jaipur,Rajasthan,India,2024-03-08,2024-05-14,1,149936.67,179924.0,0.4886
+CUST0025,Customer_25,customer25@example.com,9709194872,Premium,Kolkata,West Bengal,India,2024-06-18,2024-06-30,20,60243.35,72292.02,0.2409
+CUST0026,Customer_26,customer26@example.com,9671988889,At-Risk,Delhi,Delhi,India,2022-03-29,2024-04-16,32,204097.8,244917.36,0.978
+CUST0027,Customer_27,customer27@example.com,9666585408,Premium,Bengaluru,Karnataka,India,2022-05-12,2024-03-17,31,236738.75,284086.5,0.1651
+CUST0028,Customer_28,customer28@example.com,9865523129,Premium,Surat,Gujarat,India,2023-03-10,2023-06-26,35,188938.67,226726.4,0.6899
+CUST0029,Customer_29,customer29@example.com,9229927269,Premium,Chennai,Tamil Nadu,India,2023-02-13,2024-01-22,24,109805.97,131767.16,0.5176
+CUST0030,Customer_30,customer30@example.com,9731832764,Premium,Hyderabad,Telangana,India,2022-08-19,2022-10-23,22,5748.05,6897.66,0.5539
+CUST0031,Customer_31,customer31@example.com,9454794895,At-Risk,Hyderabad,Telangana,India,2022-01-08,2022-03-21,4,57620.98,69145.18,0.9054
+CUST0032,Customer_32,customer32@example.com,9242068763,Premium,Delhi,Delhi,India,2023-06-11,2023-10-10,18,167409.96,200891.95,0.2142
+CUST0033,Customer_33,customer33@example.com,9304451095,At-Risk,Bhopal,Madhya Pradesh,India,2024-06-22,2024-06-29,16,196262.55,235515.06,0.8075
+CUST0034,Customer_34,customer34@example.com,9882839238,Premium,Delhi,Delhi,India,2022-04-10,2024-02-13,28,88897.24,106676.69,0.4111
+CUST0035,Customer_35,customer35@example.com,9959629660,At-Risk,Mumbai,Maharashtra,India,2023-11-21,2024-05-06,7,15622.86,18747.43,0.7282
+CUST0036,Customer_36,customer36@example.com,9297018781,Regular,Delhi,Delhi,India,2022-09-12,2023-03-27,13,134303.3,161163.96,0.1402
+CUST0037,Customer_37,customer37@example.com,9690907304,At-Risk,Chennai,Tamil Nadu,India,2023-04-19,2023-08-24,5,111061.12,133273.34,0.8613
+CUST0038,Customer_38,customer38@example.com,9909134796,At-Risk,Delhi,Delhi,India,2022-02-21,2023-12-20,35,209088.88,250906.66,0.969
+CUST0039,Customer_39,customer39@example.com,9162959284,At-Risk,Hyderabad,Telangana,India,2022-06-20,2023-08-10,32,120598.93,144718.72,0.8647
+CUST0040,Customer_40,customer40@example.com,9588561518,At-Risk,Bengaluru,Karnataka,India,2023-01-24,2023-01-26,25,66668.16,80001.79,0.7841
+CUST0041,Customer_41,customer41@example.com,9303901283,Premium,Chennai,Tamil Nadu,India,2023-03-10,2024-02-29,36,165636.89,198764.27,0.4867
+CUST0042,Customer_42,customer42@example.com,9436730606,Premium,Chennai,Tamil Nadu,India,2022-08-11,2022-10-09,38,184066.43,220879.72,0.061
+CUST0043,Customer_43,customer43@example.com,9269042105,At-Risk,Mumbai,Maharashtra,India,2022-02-21,2023-10-12,31,125961.17,151153.4,0.8527
+CUST0044,Customer_44,customer44@example.com,9352548261,Regular,Mumbai,Maharashtra,India,2023-06-05,2023-07-16,12,17596.07,21115.28,0.068
+CUST0045,Customer_45,customer45@example.com,9188029013,Premium,Pune,Maharashtra,India,2022-05-03,2023-12-07,16,144940.3,173928.36,0.0397
+CUST0046,Customer_46,customer46@example.com,9319321646,At-Risk,Pune,Maharashtra,India,2023-11-05,2024-04-02,37,130934.29,157121.15,0.9347
+CUST0047,Customer_47,customer47@example.com,9793101194,Premium,Lucknow,Uttar Pradesh,India,2024-01-04,2024-03-24,16,66770.82,80124.98,0.1309
+CUST0048,Customer_48,customer48@example.com,9704509817,New,Chennai,Tamil Nadu,India,2023-04-14,2023-09-22,5,2824.21,3389.05,0.6212
+CUST0049,Customer_49,customer49@example.com,9474745382,Regular,Delhi,Delhi,India,2022-03-17,2023-09-18,14,126718.23,152061.88,0.1325
+CUST0050,Customer_50,customer50@example.com,9683275843,Premium,Delhi,Delhi,India,2024-06-19,2024-06-22,24,71604.35,85925.22,0.4382
+CUST0051,Customer_51,customer51@example.com,9812308209,New,Bhopal,Madhya Pradesh,India,2022-11-06,2024-04-30,1,167131.87,200558.24,0.5546
+CUST0052,Customer_52,customer52@example.com,9694019365,Premium,Delhi,Delhi,India,2024-06-18,2024-06-20,17,29299.45,35159.34,0.107
+CUST0053,Customer_53,customer53@example.com,9838194420,Premium,Bengaluru,Karnataka,India,2022-10-06,2023-07-21,39,53052.1,63662.52,0.3429
+CUST0054,Customer_54,customer54@example.com,9154544899,At-Risk,Lucknow,Uttar Pradesh,India,2024-05-23,2024-06-08,33,122388.7,146866.44,0.9053
+CUST0055,Customer_55,customer55@example.com,9240466536,Premium,Delhi,Delhi,India,2023-10-12,2024-05-15,18,11499.65,13799.58,0.3336
+CUST0056,Customer_56,customer56@example.com,9110382761,Premium,Lucknow,Uttar Pradesh,India,2022-09-26,2023-03-10,29,138144.27,165773.12,0.4277
+CUST0057,Customer_57,customer57@example.com,9725464884,At-Risk,Delhi,Delhi,India,2022-03-19,2024-02-24,10,136624.78,163949.74,0.8346
+CUST0058,Customer_58,customer58@example.com,9954829815,Regular,Jaipur,Rajasthan,India,2022-06-01,2023-08-15,9,10936.3,13123.56,0.3647
+CUST0059,Customer_59,customer59@example.com,9701170349,Premium,Mumbai,Maharashtra,India,2023-01-02,2023-08-05,16,166899.89,200279.87,0.3537
+CUST0060,Customer_60,customer60@example.com,9970559510,At-Risk,Pune,Maharashtra,India,2023-09-28,2023-12-16,16,216219.12,259462.94,0.9762
+CUST0061,Customer_61,customer61@example.com,9940081098,At-Risk,Bengaluru,Karnataka,India,2024-06-21,2024-06-27,2,45250.49,54300.59,0.9245
+CUST0062,Customer_62,customer62@example.com,9216066793,At-Risk,Pune,Maharashtra,India,2024-04-01,2024-06-25,16,67068.02,80481.62,0.7874
+CUST0063,Customer_63,customer63@example.com,9594246837,At-Risk,Pune,Maharashtra,India,2024-06-12,2024-06-13,31,55997.21,67196.65,0.8166
+CUST0064,Customer_64,customer64@example.com,9452468587,Regular,Kolkata,West Bengal,India,2022-11-09,2023-06-30,15,6404.28,7685.14,0.1931
+CUST0065,Customer_65,customer65@example.com,9829627019,Premium,Chennai,Tamil Nadu,India,2024-06-04,2024-06-06,18,88110.96,105733.15,0.5094
+CUST0066,Customer_66,customer66@example.com,9723403479,Regular,Jaipur,Rajasthan,India,2022-12-06,2023-01-03,8,219321.08,263185.3,0.2612
+CUST0067,Customer_67,customer67@example.com,9436808455,At-Risk,Chennai,Tamil Nadu,India,2022-02-09,2022-05-31,39,108923.66,130708.39,0.7285
+CUST0068,Customer_68,customer68@example.com,9373506211,Regular,Pune,Maharashtra,India,2023-09-13,2024-05-31,8,96606.26,115927.51,0.5766
+CUST0069,Customer_69,customer69@example.com,9837507241,At-Risk,Mumbai,Maharashtra,India,2023-12-27,2024-04-16,1,130220.13,156264.16,0.8065
+CUST0070,Customer_70,customer70@example.com,9454549587,At-Risk,Bhopal,Madhya Pradesh,India,2024-01-30,2024-03-20,24,108108.7,129730.44,0.9489
+CUST0071,Customer_71,customer71@example.com,9450236225,Premium,Surat,Gujarat,India,2022-11-18,2023-03-25,20,127027.06,152432.47,0.6669
+CUST0072,Customer_72,customer72@example.com,9507104143,Premium,Pune,Maharashtra,India,2023-12-15,2024-02-28,36,32258.31,38709.97,0.4204
+CUST0073,Customer_73,customer73@example.com,9995205588,Premium,Lucknow,Uttar Pradesh,India,2024-02-06,2024-03-21,40,142491.76,170990.11,0.4061
+CUST0074,Customer_74,customer74@example.com,9802984810,Regular,Mumbai,Maharashtra,India,2022-11-08,2023-08-28,14,107757.09,129308.51,0.58
+CUST0075,Customer_75,customer75@example.com,9952266893,Premium,Kolkata,West Bengal,India,2023-04-22,2023-12-04,29,169068.99,202882.79,0.5112
+CUST0076,Customer_76,customer76@example.com,9764926227,Regular,Bhopal,Madhya Pradesh,India,2022-06-23,2024-04-27,6,71304.71,85565.65,0.6639
+CUST0077,Customer_77,customer77@example.com,9313814138,Premium,Kolkata,West Bengal,India,2022-04-06,2024-05-14,16,168362.52,202035.02,0.2246
+CUST0078,Customer_78,customer78@example.com,9925159146,Premium,Bengaluru,Karnataka,India,2022-01-26,2022-03-14,16,245992.04,295190.45,0.6113
+CUST0079,Customer_79,customer79@example.com,9630833445,Premium,Delhi,Delhi,India,2023-04-12,2023-11-10,37,49011.59,58813.91,0.6964
+CUST0080,Customer_80,customer80@example.com,9214447237,At-Risk,Pune,Maharashtra,India,2022-09-07,2023-02-05,1,223218.63,267862.36,0.8604
+CUST0081,Customer_81,customer81@example.com,9230307805,Premium,Pune,Maharashtra,India,2022-08-13,2023-02-09,34,116405.2,139686.24,0.5574
+CUST0082,Customer_82,customer82@example.com,9910943524,Premium,Ahmedabad,Gujarat,India,2022-05-17,2023-09-04,34,246979.17,296375.0,0.5955
+CUST0083,Customer_83,customer83@example.com,9270894498,Premium,Ahmedabad,Gujarat,India,2023-09-20,2024-06-04,28,207727.01,249272.41,0.5479
+CUST0084,Customer_84,customer84@example.com,9784683755,Premium,Bhopal,Madhya Pradesh,India,2024-06-01,2024-06-16,29,65168.29,78201.95,0.2472
+CUST0085,Customer_85,customer85@example.com,9406798268,Premium,Chennai,Tamil Nadu,India,2024-02-24,2024-06-27,16,69012.06,82814.47,0.0775
+CUST0086,Customer_86,customer86@example.com,9261953189,Premium,Hyderabad,Telangana,India,2022-10-06,2023-09-14,21,223310.19,267972.23,0.0806
+CUST0087,Customer_87,customer87@example.com,9682624278,Regular,Hyderabad,Telangana,India,2023-01-28,2023-07-03,14,16525.1,19830.12,0.4076
+CUST0088,Customer_88,customer88@example.com,9926561919,Regular,Ahmedabad,Gujarat,India,2023-03-02,2023-04-02,14,208306.35,249967.62,0.3895
+CUST0089,Customer_89,customer89@example.com,9477698143,Premium,Surat,Gujarat,India,2023-12-14,2023-12-19,37,95405.07,114486.08,0.0059
+CUST0090,Customer_90,customer90@example.com,9958851904,At-Risk,Chennai,Tamil Nadu,India,2024-02-11,2024-05-20,27,134786.03,161743.24,0.7346
+CUST0091,Customer_91,customer91@example.com,9517532243,Regular,Surat,Gujarat,India,2022-08-14,2023-12-26,15,68597.36,82316.83,0.4856
+CUST0092,Customer_92,customer92@example.com,9237039296,At-Risk,Kolkata,West Bengal,India,2023-11-16,2024-05-07,26,181183.25,217419.9,0.8405
+CUST0093,Customer_93,customer93@example.com,9190137896,Premium,Surat,Gujarat,India,2023-07-01,2023-07-14,26,148177.25,177812.7,0.663
+CUST0094,Customer_94,customer94@example.com,9451492250,Premium,Lucknow,Uttar Pradesh,India,2023-03-15,2023-05-23,30,45841.39,55009.67,0.2602
+CUST0095,Customer_95,customer95@example.com,9907464398,Premium,Hyderabad,Telangana,India,2023-04-11,2023-09-25,22,190426.81,228512.17,0.3791
+CUST0096,Customer_96,customer96@example.com,9475767056,Premium,Pune,Maharashtra,India,2022-09-16,2022-12-08,31,5336.13,6403.36,0.5394
+CUST0097,Customer_97,customer97@example.com,9314061901,At-Risk,Hyderabad,Telangana,India,2023-10-28,2023-11-14,3,188681.18,226417.42,0.9496
+CUST0098,Customer_98,customer98@example.com,9705557720,Premium,Mumbai,Maharashtra,India,2023-09-29,2023-12-16,16,31992.13,38390.56,0.6695
+CUST0099,Customer_99,customer99@example.com,9752027025,Premium,Hyderabad,Telangana,India,2023-04-22,2024-04-14,17,191841.08,230209.3,0.1678
+CUST0100,Customer_100,customer100@example.com,9127571992,Regular,Bhopal,Madhya Pradesh,India,2024-01-06,2024-02-04,11,241197.83,289437.4,0.1081
+CUST0101,Customer_101,customer101@example.com,9735760237,Premium,Chennai,Tamil Nadu,India,2023-08-13,2024-02-21,26,235396.91,282476.29,0.1983
+CUST0102,Customer_102,customer102@example.com,9834717549,At-Risk,Bhopal,Madhya Pradesh,India,2024-04-30,2024-06-09,16,25924.38,31109.26,0.7725
+CUST0103,Customer_103,customer103@example.com,9559967386,Premium,Surat,Gujarat,India,2024-04-04,2024-04-19,37,195767.52,234921.02,0.3472
+CUST0104,Customer_104,customer104@example.com,9551034639,Premium,Lucknow,Uttar Pradesh,India,2023-01-15,2023-03-26,33,162062.04,194474.45,0.0127
+CUST0105,Customer_105,customer105@example.com,9859466878,At-Risk,Ahmedabad,Gujarat,India,2022-04-19,2023-07-06,24,159078.48,190894.18,0.8287
+CUST0106,Customer_106,customer106@example.com,9967797300,Premium,Bengaluru,Karnataka,India,2023-03-22,2023-06-20,34,241385.7,289662.84,0.2701
+CUST0107,Customer_107,customer107@example.com,9388187517,At-Risk,Jaipur,Rajasthan,India,2024-03-04,2024-05-04,30,109175.84,131011.01,0.731
+CUST0108,Customer_108,customer108@example.com,9905817775,Regular,Kolkata,West Bengal,India,2024-05-22,2024-06-06,6,70092.6,84111.12,0.4508
+CUST0109,Customer_109,customer109@example.com,9448981305,Premium,Ahmedabad,Gujarat,India,2023-08-07,2024-06-14,25,84430.96,101317.15,0.4943
+CUST0110,Customer_110,customer110@example.com,9740116562,Premium,Bengaluru,Karnataka,India,2023-05-15,2023-08-31,23,199559.17,239471.0,0.3403
+CUST0111,Customer_111,customer111@example.com,9191926217,At-Risk,Bhopal,Madhya Pradesh,India,2024-06-20,2024-06-24,36,3032.7,3639.24,0.9481
+CUST0112,Customer_112,customer112@example.com,9611201082,Premium,Hyderabad,Telangana,India,2024-01-08,2024-04-21,32,139016.46,166819.75,0.2403
+CUST0113,Customer_113,customer113@example.com,9337937327,Premium,Lucknow,Uttar Pradesh,India,2023-12-30,2024-05-03,29,198336.75,238004.1,0.0931
+CUST0114,Customer_114,customer114@example.com,9694287057,Premium,Pune,Maharashtra,India,2023-12-10,2024-02-10,20,166158.03,199389.64,0.369
+CUST0115,Customer_115,customer115@example.com,9390894296,At-Risk,Jaipur,Rajasthan,India,2022-12-19,2024-02-27,36,83032.43,99638.92,0.7029
+CUST0116,Customer_116,customer116@example.com,9897662466,Regular,Chennai,Tamil Nadu,India,2022-09-15,2023-05-09,8,180460.44,216552.53,0.3155
+CUST0117,Customer_117,customer117@example.com,9878017216,Regular,Jaipur,Rajasthan,India,2024-02-20,2024-04-07,13,54487.97,65385.56,0.4842
+CUST0118,Customer_118,customer118@example.com,9487493096,Regular,Surat,Gujarat,India,2024-02-18,2024-04-30,7,208240.78,249888.94,0.2962
+CUST0119,Customer_119,customer119@example.com,9158546865,Premium,Bengaluru,Karnataka,India,2022-11-06,2022-11-20,35,32082.45,38498.94,0.0455
+CUST0120,Customer_120,customer120@example.com,9405307028,Premium,Jaipur,Rajasthan,India,2022-10-27,2023-03-05,32,26095.62,31314.74,0.0123
+CUST0121,Customer_121,customer121@example.com,9612957813,Premium,Ahmedabad,Gujarat,India,2023-05-06,2023-12-17,22,46498.74,55798.49,0.0514
+CUST0122,Customer_122,customer122@example.com,9837071174,Premium,Delhi,Delhi,India,2024-04-21,2024-04-29,26,123190.77,147828.92,0.577
+CUST0123,Customer_123,customer123@example.com,9366493008,Premium,Mumbai,Maharashtra,India,2022-06-05,2022-11-04,37,237306.85,284768.22,0.0852
+CUST0124,Customer_124,customer124@example.com,9932894596,Premium,Delhi,Delhi,India,2023-07-26,2024-02-24,39,149233.65,179080.38,0.6184
+CUST0125,Customer_125,customer125@example.com,9560452529,Premium,Jaipur,Rajasthan,India,2023-01-25,2024-04-30,29,74689.61,89627.53,0.5885
+CUST0126,Customer_126,customer126@example.com,9918982730,At-Risk,Chennai,Tamil Nadu,India,2023-08-06,2024-06-18,4,152602.91,183123.49,0.7401
+CUST0127,Customer_127,customer127@example.com,9286630878,Premium,Hyderabad,Telangana,India,2023-10-03,2024-01-19,17,165276.82,198332.18,0.1571
+CUST0128,Customer_128,customer128@example.com,9604564682,New,Jaipur,Rajasthan,India,2022-03-18,2022-08-25,1,102425.13,122910.16,0.6894
+CUST0129,Customer_129,customer129@example.com,9587512424,At-Risk,Chennai,Tamil Nadu,India,2022-02-03,2022-09-28,19,176885.48,212262.58,0.703
+CUST0130,Customer_130,customer130@example.com,9809939880,Premium,Delhi,Delhi,India,2023-12-05,2024-02-02,17,197063.09,236475.71,0.6251
+CUST0131,Customer_131,customer131@example.com,9385220694,Premium,Hyderabad,Telangana,India,2023-03-12,2023-05-09,35,56589.96,67907.95,0.149
+CUST0132,Customer_132,customer132@example.com,9985021282,Regular,Bengaluru,Karnataka,India,2022-03-15,2022-05-15,11,198260.83,237913.0,0.595
+CUST0133,Customer_133,customer133@example.com,9532190231,Regular,Surat,Gujarat,India,2022-10-23,2024-01-15,8,117440.14,140928.17,0.3041
+CUST0134,Customer_134,customer134@example.com,9563887247,Premium,Chennai,Tamil Nadu,India,2023-05-28,2024-02-28,32,109720.84,131665.01,0.598
+CUST0135,Customer_135,customer135@example.com,9997603725,At-Risk,Bhopal,Madhya Pradesh,India,2022-11-27,2023-08-10,2,23286.06,27943.27,0.9619
+CUST0136,Customer_136,customer136@example.com,9288109614,At-Risk,Surat,Gujarat,India,2023-08-25,2023-09-04,18,144273.62,173128.34,0.7631
+CUST0137,Customer_137,customer137@example.com,9728492896,Premium,Ahmedabad,Gujarat,India,2023-06-16,2024-05-14,29,229060.16,274872.19,0.1815
+CUST0138,Customer_138,customer138@example.com,9444733679,Regular,Pune,Maharashtra,India,2023-10-13,2024-06-20,6,117767.59,141321.11,0.4083
+CUST0139,Customer_139,customer139@example.com,9811443654,Premium,Lucknow,Uttar Pradesh,India,2022-04-18,2022-09-29,22,103205.45,123846.54,0.4955
+CUST0140,Customer_140,customer140@example.com,9447112584,New,Pune,Maharashtra,India,2024-04-13,2024-06-22,3,113979.06,136774.87,0.3145
+CUST0141,Customer_141,customer141@example.com,9682605435,Premium,Delhi,Delhi,India,2024-03-02,2024-04-22,33,206319.34,247583.21,0.0012
+CUST0142,Customer_142,customer142@example.com,9635252889,Regular,Ahmedabad,Gujarat,India,2023-02-28,2023-03-27,13,129850.63,155820.76,0.6226
+CUST0143,Customer_143,customer143@example.com,9409268943,New,Lucknow,Uttar Pradesh,India,2023-03-29,2024-04-21,4,51287.78,61545.34,0.5492
+CUST0144,Customer_144,customer144@example.com,9958256589,Regular,Ahmedabad,Gujarat,India,2024-06-20,2024-06-27,8,7702.93,9243.52,0.63
+CUST0145,Customer_145,customer145@example.com,9200082623,Premium,Hyderabad,Telangana,India,2023-12-28,2024-02-06,20,137934.33,165521.2,0.5523
+CUST0146,Customer_146,customer146@example.com,9265325235,Premium,Hyderabad,Telangana,India,2024-05-11,2024-05-18,30,236791.66,284149.99,0.6477
+CUST0147,Customer_147,customer147@example.com,9618079974,Premium,Ahmedabad,Gujarat,India,2024-01-04,2024-03-18,33,176500.2,211800.24,0.4155
+CUST0148,Customer_148,customer148@example.com,9743576792,Premium,Ahmedabad,Gujarat,India,2022-09-07,2023-12-18,36,36588.17,43905.8,0.1906
+CUST0149,Customer_149,customer149@example.com,9545541033,At-Risk,Jaipur,Rajasthan,India,2024-02-04,2024-03-09,5,69423.73,83308.48,0.79
+CUST0150,Customer_150,customer150@example.com,9420571903,Premium,Kolkata,West Bengal,India,2024-03-17,2024-05-20,18,205227.09,246272.51,0.2828
+CUST0151,Customer_151,customer151@example.com,9456954682,Regular,Surat,Gujarat,India,2023-08-17,2024-04-23,10,111913.57,134296.28,0.4843
+CUST0152,Customer_152,customer152@example.com,9848933239,At-Risk,Jaipur,Rajasthan,India,2024-02-21,2024-05-27,30,233246.64,279895.97,0.8696
+CUST0153,Customer_153,customer153@example.com,9441639230,Regular,Hyderabad,Telangana,India,2023-08-09,2024-02-21,15,214075.24,256890.29,0.4108
+CUST0154,Customer_154,customer154@example.com,9981270974,Premium,Bhopal,Madhya Pradesh,India,2023-04-30,2024-04-25,25,96826.65,116191.98,0.6637
+CUST0155,Customer_155,customer155@example.com,9456476596,At-Risk,Lucknow,Uttar Pradesh,India,2022-06-05,2023-10-25,3,31998.44,38398.13,0.9654
+CUST0156,Customer_156,customer156@example.com,9875718152,Regular,Delhi,Delhi,India,2024-06-14,2024-06-28,7,131724.8,158069.76,0.4569
+CUST0157,Customer_157,customer157@example.com,9384566044,At-Risk,Bengaluru,Karnataka,India,2023-02-24,2024-05-14,10,19169.65,23003.58,0.7815
+CUST0158,Customer_158,customer158@example.com,9672972597,At-Risk,Kolkata,West Bengal,India,2023-10-01,2024-04-21,6,213015.44,255618.53,0.8523
+CUST0159,Customer_159,customer159@example.com,9777703980,Premium,Pune,Maharashtra,India,2022-11-21,2024-04-03,35,9456.83,11348.2,0.0684
+CUST0160,Customer_160,customer160@example.com,9780481547,Regular,Lucknow,Uttar Pradesh,India,2022-10-22,2023-06-11,6,108775.88,130531.06,0.0984
+CUST0161,Customer_161,customer161@example.com,9131081879,Premium,Bhopal,Madhya Pradesh,India,2024-06-12,2024-06-15,29,42008.01,50409.61,0.2995
+CUST0162,Customer_162,customer162@example.com,9362204999,Premium,Mumbai,Maharashtra,India,2022-11-29,2023-01-25,19,89936.6,107923.92,0.4307
+CUST0163,Customer_163,customer163@example.com,9510753814,Regular,Jaipur,Rajasthan,India,2023-02-26,2023-12-12,12,42910.92,51493.1,0.079
+CUST0164,Customer_164,customer164@example.com,9595155950,Premium,Surat,Gujarat,India,2023-12-01,2024-01-31,32,228250.84,273901.01,0.1431
+CUST0165,Customer_165,customer165@example.com,9599561877,At-Risk,Lucknow,Uttar Pradesh,India,2022-09-18,2024-01-01,17,166876.76,200252.11,0.8989
+CUST0166,Customer_166,customer166@example.com,9730900313,At-Risk,Chennai,Tamil Nadu,India,2023-11-25,2024-04-12,11,18928.54,22714.25,0.9452
+CUST0167,Customer_167,customer167@example.com,9513061224,Premium,Chennai,Tamil Nadu,India,2023-10-17,2024-05-21,17,114480.54,137376.65,0.3021
+CUST0168,Customer_168,customer168@example.com,9850845198,Premium,Ahmedabad,Gujarat,India,2022-04-20,2022-12-18,25,143194.71,171833.65,0.5748
+CUST0169,Customer_169,customer169@example.com,9836371599,Premium,Chennai,Tamil Nadu,India,2022-01-23,2024-05-21,26,68982.85,82779.42,0.5659
+CUST0170,Customer_170,customer170@example.com,9932945529,At-Risk,Bhopal,Madhya Pradesh,India,2022-02-20,2023-11-02,32,208293.31,249951.97,0.9029
+CUST0171,Customer_171,customer171@example.com,9827744047,Regular,Hyderabad,Telangana,India,2023-09-14,2024-03-12,15,159336.16,191203.39,0.6209
+CUST0172,Customer_172,customer172@example.com,9794002948,At-Risk,Bhopal,Madhya Pradesh,India,2024-02-25,2024-05-19,9,157247.9,188697.48,0.9034
+CUST0173,Customer_173,customer173@example.com,9196779973,At-Risk,Mumbai,Maharashtra,India,2022-11-13,2024-02-07,3,145103.66,174124.39,0.7324
+CUST0174,Customer_174,customer174@example.com,9492836532,At-Risk,Chennai,Tamil Nadu,India,2022-12-01,2024-01-30,12,50598.3,60717.96,0.7865
+CUST0175,Customer_175,customer175@example.com,9617380166,At-Risk,Jaipur,Rajasthan,India,2023-05-29,2023-10-15,11,64614.04,77536.85,0.8247
+CUST0176,Customer_176,customer176@example.com,9909763993,Regular,Chennai,Tamil Nadu,India,2024-02-04,2024-04-30,8,117348.68,140818.42,0.0753
+CUST0177,Customer_177,customer177@example.com,9114945047,At-Risk,Hyderabad,Telangana,India,2024-05-30,2024-06-24,36,91760.87,110113.04,0.7907
+CUST0178,Customer_178,customer178@example.com,9381493671,At-Risk,Chennai,Tamil Nadu,India,2023-07-04,2023-09-05,30,92462.12,110954.54,0.749
+CUST0179,Customer_179,customer179@example.com,9765233376,Regular,Surat,Gujarat,India,2023-01-26,2024-02-10,7,168871.72,202646.06,0.4715
+CUST0180,Customer_180,customer180@example.com,9852775879,New,Jaipur,Rajasthan,India,2022-12-02,2023-07-16,5,159033.28,190839.94,0.4643
+CUST0181,Customer_181,customer181@example.com,9426808977,At-Risk,Chennai,Tamil Nadu,India,2023-10-27,2024-02-08,8,35374.36,42449.23,0.9463
+CUST0182,Customer_182,customer182@example.com,9587096273,Premium,Ahmedabad,Gujarat,India,2022-04-29,2022-08-06,16,221871.2,266245.44,0.1357
+CUST0183,Customer_183,customer183@example.com,9265917699,At-Risk,Kolkata,West Bengal,India,2023-11-18,2024-05-26,35,105072.12,126086.54,0.7423
+CUST0184,Customer_184,customer184@example.com,9400368694,At-Risk,Pune,Maharashtra,India,2023-11-02,2023-11-27,32,154105.23,184926.28,0.9391
+CUST0185,Customer_185,customer185@example.com,9489431174,At-Risk,Mumbai,Maharashtra,India,2023-12-08,2024-03-11,14,111124.08,133348.9,0.9506
+CUST0186,Customer_186,customer186@example.com,9165015165,Premium,Delhi,Delhi,India,2023-12-04,2024-03-07,35,225473.2,270567.84,0.6448
+CUST0187,Customer_187,customer187@example.com,9198433586,At-Risk,Pune,Maharashtra,India,2022-10-10,2023-04-22,8,237278.19,284733.83,0.8242
+CUST0188,Customer_188,customer188@example.com,9458102728,Premium,Lucknow,Uttar Pradesh,India,2022-08-06,2024-05-24,39,242787.78,291345.34,0.0506
+CUST0189,Customer_189,customer189@example.com,9322433532,At-Risk,Hyderabad,Telangana,India,2022-05-09,2023-12-08,14,17618.23,21141.88,0.7652
+CUST0190,Customer_190,customer190@example.com,9739930411,At-Risk,Surat,Gujarat,India,2022-08-10,2023-04-05,22,193704.96,232445.95,0.7886
+CUST0191,Customer_191,customer191@example.com,9218032515,At-Risk,Mumbai,Maharashtra,India,2022-10-11,2023-03-08,9,135283.76,162340.51,0.7985
+CUST0192,Customer_192,customer192@example.com,9355477113,At-Risk,Lucknow,Uttar Pradesh,India,2024-06-06,2024-06-06,9,4207.65,5049.18,0.79
+CUST0193,Customer_193,customer193@example.com,9552002959,Regular,Surat,Gujarat,India,2022-11-28,2022-12-14,12,66709.19,80051.03,0.1268
+CUST0194,Customer_194,customer194@example.com,9651085057,At-Risk,Jaipur,Rajasthan,India,2022-04-27,2024-05-29,5,119323.37,143188.04,0.778
+CUST0195,Customer_195,customer195@example.com,9880871219,Premium,Surat,Gujarat,India,2022-04-22,2023-07-28,33,55776.66,66931.99,0.6151
+CUST0196,Customer_196,customer196@example.com,9614302907,Premium,Lucknow,Uttar Pradesh,India,2023-06-18,2023-11-19,30,161013.5,193216.2,0.0312
+CUST0197,Customer_197,customer197@example.com,9178910051,At-Risk,Pune,Maharashtra,India,2023-03-13,2024-02-27,7,122822.08,147386.5,0.9097
+CUST0198,Customer_198,customer198@example.com,9728530544,New,Delhi,Delhi,India,2022-11-26,2023-04-26,5,31984.8,38381.76,0.6243
+CUST0199,Customer_199,customer199@example.com,9587173220,Premium,Jaipur,Rajasthan,India,2023-12-31,2024-03-23,25,248659.63,298391.56,0.5306
+CUST0200,Customer_200,customer200@example.com,9802992685,Regular,Jaipur,Rajasthan,India,2023-09-12,2024-04-19,7,198377.48,238052.98,0.1144
+CUST0201,Customer_201,customer201@example.com,9584853393,Premium,Lucknow,Uttar Pradesh,India,2024-06-17,2024-06-29,36,180349.56,216419.47,0.215
+CUST0202,Customer_202,customer202@example.com,9435596237,At-Risk,Hyderabad,Telangana,India,2023-02-28,2023-08-20,30,99983.18,119979.82,0.7296
+CUST0203,Customer_203,customer203@example.com,9609241268,Premium,Pune,Maharashtra,India,2022-11-17,2023-08-05,24,238421.33,286105.6,0.6868
+CUST0204,Customer_204,customer204@example.com,9500126515,At-Risk,Delhi,Delhi,India,2022-04-04,2022-06-30,6,108253.19,129903.83,0.7446
+CUST0205,Customer_205,customer205@example.com,9819421270,Premium,Bengaluru,Karnataka,India,2023-07-24,2023-08-23,38,239177.84,287013.41,0.5617
+CUST0206,Customer_206,customer206@example.com,9408839723,At-Risk,Delhi,Delhi,India,2023-02-25,2023-08-25,28,217088.99,260506.79,0.7211
+CUST0207,Customer_207,customer207@example.com,9805165232,Regular,Surat,Gujarat,India,2022-11-16,2023-11-11,7,144690.67,173628.8,0.2127
+CUST0208,Customer_208,customer208@example.com,9918841563,Premium,Ahmedabad,Gujarat,India,2022-08-18,2022-12-06,23,211420.67,253704.8,0.3676
+CUST0209,Customer_209,customer209@example.com,9978779150,At-Risk,Chennai,Tamil Nadu,India,2023-08-11,2023-12-04,28,211366.21,253639.45,0.9745
+CUST0210,Customer_210,customer210@example.com,9387169808,At-Risk,Surat,Gujarat,India,2023-09-21,2023-10-04,39,232306.53,278767.84,0.8295
+CUST0211,Customer_211,customer211@example.com,9294782734,Premium,Mumbai,Maharashtra,India,2022-07-04,2023-04-09,20,230423.61,276508.33,0.351
+CUST0212,Customer_212,customer212@example.com,9132917811,New,Bengaluru,Karnataka,India,2023-08-03,2024-02-24,5,35897.73,43077.28,0.6332
+CUST0213,Customer_213,customer213@example.com,9269016920,Regular,Delhi,Delhi,India,2024-02-04,2024-06-18,14,94360.5,113232.6,0.4536
+CUST0214,Customer_214,customer214@example.com,9267052653,At-Risk,Kolkata,West Bengal,India,2022-11-16,2023-10-14,37,149257.83,179109.4,0.8833
+CUST0215,Customer_215,customer215@example.com,9621475287,Regular,Bengaluru,Karnataka,India,2024-02-12,2024-02-24,6,68389.66,82067.59,0.6619
+CUST0216,Customer_216,customer216@example.com,9470626529,Premium,Surat,Gujarat,India,2023-03-29,2023-10-27,18,54284.46,65141.35,0.5123
+CUST0217,Customer_217,customer217@example.com,9148766522,Premium,Pune,Maharashtra,India,2022-04-24,2023-02-08,38,121914.87,146297.84,0.6671
+CUST0218,Customer_218,customer218@example.com,9326810757,Premium,Hyderabad,Telangana,India,2023-02-09,2024-06-27,39,14168.1,17001.72,0.2044
+CUST0219,Customer_219,customer219@example.com,9902100304,Premium,Bengaluru,Karnataka,India,2024-02-22,2024-04-27,19,82366.53,98839.84,0.0077
+CUST0220,Customer_220,customer220@example.com,9699924859,Premium,Pune,Maharashtra,India,2022-06-29,2022-11-08,25,133379.3,160055.16,0.2301
+CUST0221,Customer_221,customer221@example.com,9568387228,At-Risk,Lucknow,Uttar Pradesh,India,2024-04-05,2024-05-20,5,99569.26,119483.11,0.742
+CUST0222,Customer_222,customer222@example.com,9861818706,Premium,Mumbai,Maharashtra,India,2023-04-16,2023-05-25,21,144151.91,172982.29,0.5734
+CUST0223,Customer_223,customer223@example.com,9284547422,At-Risk,Lucknow,Uttar Pradesh,India,2023-03-04,2023-07-30,8,101555.56,121866.67,0.9662
+CUST0224,Customer_224,customer224@example.com,9361259074,At-Risk,Surat,Gujarat,India,2023-04-17,2024-06-15,24,22488.41,26986.09,0.8445
+CUST0225,Customer_225,customer225@example.com,9900801837,At-Risk,Pune,Maharashtra,India,2023-08-27,2024-03-19,34,20122.45,24146.94,0.8705
+CUST0226,Customer_226,customer226@example.com,9669732591,Regular,Kolkata,West Bengal,India,2022-08-15,2023-07-22,11,19556.65,23467.98,0.6332
+CUST0227,Customer_227,customer227@example.com,9975139327,At-Risk,Jaipur,Rajasthan,India,2022-07-18,2023-07-10,23,181981.09,218377.31,0.8189
+CUST0228,Customer_228,customer228@example.com,9264142683,Regular,Bengaluru,Karnataka,India,2022-08-30,2022-12-13,10,64364.07,77236.88,0.1735
+CUST0229,Customer_229,customer229@example.com,9722199123,Premium,Lucknow,Uttar Pradesh,India,2022-03-19,2022-09-16,32,116256.29,139507.55,0.5637
+CUST0230,Customer_230,customer230@example.com,9439451556,At-Risk,Ahmedabad,Gujarat,India,2023-11-29,2024-04-21,40,81140.46,97368.55,0.971
+CUST0231,Customer_231,customer231@example.com,9394928601,Premium,Bengaluru,Karnataka,India,2023-03-27,2023-04-30,31,110830.91,132997.09,0.3028
+CUST0232,Customer_232,customer232@example.com,9140380477,Premium,Surat,Gujarat,India,2022-02-27,2023-02-22,33,19010.57,22812.68,0.4617
+CUST0233,Customer_233,customer233@example.com,9196955134,At-Risk,Mumbai,Maharashtra,India,2023-01-13,2023-11-02,5,161344.28,193613.14,0.9774
+CUST0234,Customer_234,customer234@example.com,9950207886,Premium,Surat,Gujarat,India,2023-09-01,2024-05-17,25,115946.56,139135.87,0.5543
+CUST0235,Customer_235,customer235@example.com,9610702777,Premium,Bhopal,Madhya Pradesh,India,2022-02-12,2023-05-18,37,163133.44,195760.13,0.3215
+CUST0236,Customer_236,customer236@example.com,9468763500,At-Risk,Jaipur,Rajasthan,India,2022-06-04,2022-08-06,29,26323.72,31588.46,0.8991
+CUST0237,Customer_237,customer237@example.com,9571825556,At-Risk,Bhopal,Madhya Pradesh,India,2022-03-28,2023-08-26,12,10265.96,12319.15,0.7076
+CUST0238,Customer_238,customer238@example.com,9515985367,At-Risk,Jaipur,Rajasthan,India,2023-06-20,2024-04-27,11,91292.54,109551.05,0.9179
+CUST0239,Customer_239,customer239@example.com,9459327003,Premium,Pune,Maharashtra,India,2024-03-04,2024-04-16,39,13565.2,16278.24,0.6309
+CUST0240,Customer_240,customer240@example.com,9877103091,Premium,Delhi,Delhi,India,2022-12-04,2023-03-10,36,169755.65,203706.78,0.2841
+CUST0241,Customer_241,customer241@example.com,9475617211,Premium,Lucknow,Uttar Pradesh,India,2023-09-10,2023-11-25,22,20834.75,25001.7,0.6636
+CUST0242,Customer_242,customer242@example.com,9190966348,At-Risk,Chennai,Tamil Nadu,India,2023-11-03,2024-04-29,26,32673.44,39208.13,0.7088
+CUST0243,Customer_243,customer243@example.com,9990087914,Premium,Chennai,Tamil Nadu,India,2023-07-27,2024-02-04,22,203389.6,244067.52,0.6701
+CUST0244,Customer_244,customer244@example.com,9488509962,Regular,Bhopal,Madhya Pradesh,India,2023-12-03,2024-04-15,6,161683.19,194019.83,0.4234
+CUST0245,Customer_245,customer245@example.com,9922653967,Regular,Mumbai,Maharashtra,India,2023-01-07,2023-11-19,12,237816.74,285380.09,0.3417
+CUST0246,Customer_246,customer246@example.com,9946237594,Regular,Ahmedabad,Gujarat,India,2022-07-16,2023-03-04,9,39158.82,46990.58,0.2958
+CUST0247,Customer_247,customer247@example.com,9922816526,Premium,Delhi,Delhi,India,2023-06-04,2024-03-06,34,9918.0,11901.6,0.3368
+CUST0248,Customer_248,customer248@example.com,9843937341,Premium,Surat,Gujarat,India,2022-05-15,2024-01-16,25,38986.06,46783.27,0.1808
+CUST0249,Customer_249,customer249@example.com,9872649234,Premium,Surat,Gujarat,India,2024-04-08,2024-04-29,29,11401.26,13681.51,0.3643
+CUST0250,Customer_250,customer250@example.com,9351258749,At-Risk,Hyderabad,Telangana,India,2023-03-31,2024-02-06,19,188221.6,225865.92,0.7838
+CUST0251,Customer_251,customer251@example.com,9828326405,Premium,Jaipur,Rajasthan,India,2022-09-02,2023-07-15,31,226041.6,271249.92,0.194
+CUST0252,Customer_252,customer252@example.com,9549533634,Premium,Surat,Gujarat,India,2023-03-28,2023-11-19,19,194641.95,233570.34,0.5029
+CUST0253,Customer_253,customer253@example.com,9788460744,Premium,Bengaluru,Karnataka,India,2024-04-16,2024-05-11,39,35030.43,42036.52,0.25
+CUST0254,Customer_254,customer254@example.com,9653953485,At-Risk,Ahmedabad,Gujarat,India,2024-06-14,2024-06-25,36,233606.24,280327.49,0.7114
+CUST0255,Customer_255,customer255@example.com,9258214411,At-Risk,Delhi,Delhi,India,2022-10-19,2023-01-12,11,68561.43,82273.72,0.9053
+CUST0256,Customer_256,customer256@example.com,9545492166,At-Risk,Pune,Maharashtra,India,2022-04-04,2022-11-17,29,221215.13,265458.16,0.9305
+CUST0257,Customer_257,customer257@example.com,9502559419,At-Risk,Mumbai,Maharashtra,India,2023-02-10,2023-10-25,24,59326.63,71191.96,0.9945
+CUST0258,Customer_258,customer258@example.com,9949738493,Regular,Hyderabad,Telangana,India,2022-01-29,2022-12-21,7,209874.48,251849.38,0.65
+CUST0259,Customer_259,customer259@example.com,9992398092,Premium,Bengaluru,Karnataka,India,2022-05-21,2022-06-29,19,229390.34,275268.41,0.4725
+CUST0260,Customer_260,customer260@example.com,9120405269,At-Risk,Bengaluru,Karnataka,India,2024-02-17,2024-06-16,29,154029.39,184835.27,0.9059
+CUST0261,Customer_261,customer261@example.com,9554466340,Premium,Chennai,Tamil Nadu,India,2022-08-09,2023-01-09,36,235086.37,282103.64,0.6089
+CUST0262,Customer_262,customer262@example.com,9550784243,Premium,Delhi,Delhi,India,2024-03-05,2024-04-10,16,75637.22,90764.66,0.0477
+CUST0263,Customer_263,customer263@example.com,9636687537,At-Risk,Lucknow,Uttar Pradesh,India,2024-03-23,2024-06-10,30,16170.38,19404.46,0.8367
+CUST0264,Customer_264,customer264@example.com,9412750915,At-Risk,Surat,Gujarat,India,2023-07-03,2023-07-11,33,143974.34,172769.21,0.7185
+CUST0265,Customer_265,customer265@example.com,9813363254,Premium,Pune,Maharashtra,India,2022-01-02,2023-09-23,23,60520.78,72624.94,0.4166
+CUST0266,Customer_266,customer266@example.com,9644738967,Premium,Lucknow,Uttar Pradesh,India,2022-03-29,2023-09-16,24,17385.99,20863.19,0.5261
+CUST0267,Customer_267,customer267@example.com,9515410649,Premium,Jaipur,Rajasthan,India,2023-07-22,2023-08-01,25,218396.19,262075.43,0.0435
+CUST0268,Customer_268,customer268@example.com,9886989426,Premium,Kolkata,West Bengal,India,2022-09-17,2022-10-03,23,197235.74,236682.89,0.3448
+CUST0269,Customer_269,customer269@example.com,9147605080,Premium,Lucknow,Uttar Pradesh,India,2023-10-06,2023-11-28,38,183929.15,220714.98,0.3325
+CUST0270,Customer_270,customer270@example.com,9846668526,Regular,Kolkata,West Bengal,India,2023-07-14,2024-01-03,12,207680.72,249216.86,0.6847
+CUST0271,Customer_271,customer271@example.com,9591429705,At-Risk,Ahmedabad,Gujarat,India,2023-10-09,2024-01-10,9,16243.58,19492.3,0.7762
+CUST0272,Customer_272,customer272@example.com,9438868427,At-Risk,Mumbai,Maharashtra,India,2022-10-28,2023-05-22,3,197881.75,237458.1,0.8858
+CUST0273,Customer_273,customer273@example.com,9794604127,Premium,Chennai,Tamil Nadu,India,2023-06-12,2024-01-01,35,118613.24,142335.89,0.0366
+CUST0274,Customer_274,customer274@example.com,9233654018,New,Hyderabad,Telangana,India,2022-10-20,2023-10-20,4,216516.67,259820.0,0.3319
+CUST0275,Customer_275,customer275@example.com,9515156661,At-Risk,Kolkata,West Bengal,India,2023-03-24,2024-06-21,26,185955.27,223146.32,0.8946
+CUST0276,Customer_276,customer276@example.com,9386389162,At-Risk,Kolkata,West Bengal,India,2022-07-11,2023-12-01,32,92153.06,110583.67,0.7973
+CUST0277,Customer_277,customer277@example.com,9293763673,At-Risk,Delhi,Delhi,India,2024-01-15,2024-05-02,6,107936.48,129523.78,0.9951
+CUST0278,Customer_278,customer278@example.com,9429097422,Regular,Jaipur,Rajasthan,India,2022-10-28,2023-09-21,7,20477.19,24572.63,0.6609
+CUST0279,Customer_279,customer279@example.com,9145478504,Regular,Ahmedabad,Gujarat,India,2023-09-10,2024-04-15,11,172596.32,207115.58,0.3515
+CUST0280,Customer_280,customer280@example.com,9949842840,Premium,Bhopal,Madhya Pradesh,India,2024-06-09,2024-06-20,40,249538.57,299446.28,0.2746
+CUST0281,Customer_281,customer281@example.com,9829511584,At-Risk,Mumbai,Maharashtra,India,2022-03-18,2024-02-03,26,91146.13,109375.36,0.8011
+CUST0282,Customer_282,customer282@example.com,9235538456,Premium,Bengaluru,Karnataka,India,2022-02-01,2022-06-27,39,169683.17,203619.8,0.4382
+CUST0283,Customer_283,customer283@example.com,9134773472,At-Risk,Delhi,Delhi,India,2022-08-30,2024-06-20,24,90856.57,109027.88,0.9495
+CUST0284,Customer_284,customer284@example.com,9919355714,Premium,Surat,Gujarat,India,2022-06-07,2024-05-02,29,237231.47,284677.76,0.372
+CUST0285,Customer_285,customer285@example.com,9399240862,Premium,Delhi,Delhi,India,2023-08-11,2023-10-20,34,92054.01,110464.81,0.3144
+CUST0286,Customer_286,customer286@example.com,9703091482,Regular,Hyderabad,Telangana,India,2022-04-27,2022-05-23,12,125011.47,150013.76,0.387
+CUST0287,Customer_287,customer287@example.com,9845156039,Premium,Delhi,Delhi,India,2022-09-26,2023-06-19,29,54035.32,64842.38,0.6119
+CUST0288,Customer_288,customer288@example.com,9865975088,Regular,Ahmedabad,Gujarat,India,2022-07-24,2022-11-26,9,213280.16,255936.19,0.452
+CUST0289,Customer_289,customer289@example.com,9690554938,At-Risk,Ahmedabad,Gujarat,India,2022-03-31,2024-02-27,21,167126.03,200551.24,0.7095
+CUST0290,Customer_290,customer290@example.com,9784725186,At-Risk,Jaipur,Rajasthan,India,2022-10-25,2023-08-28,11,178096.37,213715.64,0.9273
+CUST0291,Customer_291,customer291@example.com,9950474042,At-Risk,Bengaluru,Karnataka,India,2024-03-23,2024-05-08,33,56448.28,67737.94,0.9851
+CUST0292,Customer_292,customer292@example.com,9601873197,New,Bengaluru,Karnataka,India,2022-08-31,2024-01-18,2,90543.68,108652.42,0.5723
+CUST0293,Customer_293,customer293@example.com,9869801588,Regular,Jaipur,Rajasthan,India,2022-05-13,2024-01-29,6,16904.15,20284.98,0.3982
+CUST0294,Customer_294,customer294@example.com,9179189225,At-Risk,Bhopal,Madhya Pradesh,India,2023-05-06,2024-01-30,27,192406.56,230887.87,0.8233
+CUST0295,Customer_295,customer295@example.com,9237798236,Premium,Bengaluru,Karnataka,India,2022-11-21,2023-02-04,29,116725.38,140070.46,0.5174
+CUST0296,Customer_296,customer296@example.com,9159499094,At-Risk,Jaipur,Rajasthan,India,2023-10-18,2024-01-19,9,108438.26,130125.91,0.9107
+CUST0297,Customer_297,customer297@example.com,9861639583,Premium,Delhi,Delhi,India,2023-06-15,2023-09-01,20,41581.94,49898.33,0.3227
+CUST0298,Customer_298,customer298@example.com,9781887358,Premium,Hyderabad,Telangana,India,2022-12-21,2024-06-04,19,211560.46,253872.55,0.2506
+CUST0299,Customer_299,customer299@example.com,9788255012,Premium,Jaipur,Rajasthan,India,2022-10-09,2023-02-14,20,153799.86,184559.83,0.0934
+CUST0300,Customer_300,customer300@example.com,9749762955,Regular,Bengaluru,Karnataka,India,2023-08-30,2024-06-22,10,43214.56,51857.47,0.6245
+CUST0301,Customer_301,customer301@example.com,9148814238,New,Kolkata,West Bengal,India,2024-05-12,2024-06-17,3,206396.45,247675.74,0.0284
+CUST0302,Customer_302,customer302@example.com,9547306651,At-Risk,Lucknow,Uttar Pradesh,India,2024-02-29,2024-05-12,17,162956.93,195548.32,0.767
+CUST0303,Customer_303,customer303@example.com,9789242701,Premium,Surat,Gujarat,India,2023-10-17,2023-11-01,32,222304.72,266765.66,0.5456
+CUST0304,Customer_304,customer304@example.com,9164331134,Premium,Chennai,Tamil Nadu,India,2023-05-10,2023-09-12,26,74709.75,89651.7,0.073
+CUST0305,Customer_305,customer305@example.com,9254263081,Premium,Bengaluru,Karnataka,India,2023-03-27,2023-10-25,31,116378.32,139653.98,0.3402
+CUST0306,Customer_306,customer306@example.com,9528118701,At-Risk,Kolkata,West Bengal,India,2024-06-01,2024-06-23,21,183682.84,220419.41,0.8608
+CUST0307,Customer_307,customer307@example.com,9600871106,Premium,Bengaluru,Karnataka,India,2024-02-18,2024-05-22,33,140631.98,168758.38,0.3191
+CUST0308,Customer_308,customer308@example.com,9512477736,Premium,Delhi,Delhi,India,2022-10-01,2024-01-04,16,35648.97,42778.76,0.0506
+CUST0309,Customer_309,customer309@example.com,9874305759,At-Risk,Surat,Gujarat,India,2023-03-05,2023-07-10,11,203462.72,244155.26,0.9338
+CUST0310,Customer_310,customer310@example.com,9431292818,Premium,Kolkata,West Bengal,India,2022-07-14,2022-12-24,32,248994.37,298793.24,0.4668
+CUST0311,Customer_311,customer311@example.com,9331009561,At-Risk,Ahmedabad,Gujarat,India,2022-01-24,2022-04-26,26,126608.39,151930.07,0.9667
+CUST0312,Customer_312,customer312@example.com,9802506364,New,Surat,Gujarat,India,2022-12-28,2023-02-15,4,70698.41,84838.09,0.5975
+CUST0313,Customer_313,customer313@example.com,9243811545,Premium,Lucknow,Uttar Pradesh,India,2023-04-27,2023-09-20,35,2540.26,3048.31,0.1075
+CUST0314,Customer_314,customer314@example.com,9712335251,Premium,Chennai,Tamil Nadu,India,2024-01-15,2024-04-17,26,91801.37,110161.64,0.4006
+CUST0315,Customer_315,customer315@example.com,9583564328,Premium,Jaipur,Rajasthan,India,2022-07-19,2023-07-25,36,72506.12,87007.34,0.3863
+CUST0316,Customer_316,customer316@example.com,9500718660,Regular,Jaipur,Rajasthan,India,2022-10-14,2024-06-30,8,32601.52,39121.82,0.0967
+CUST0317,Customer_317,customer317@example.com,9636954564,Regular,Kolkata,West Bengal,India,2023-07-26,2024-01-29,10,50164.94,60197.93,0.5091
+CUST0318,Customer_318,customer318@example.com,9657629251,At-Risk,Mumbai,Maharashtra,India,2022-02-16,2022-03-27,9,178541.17,214249.4,0.804
+CUST0319,Customer_319,customer319@example.com,9442019016,At-Risk,Ahmedabad,Gujarat,India,2022-06-02,2024-02-12,33,35375.36,42450.43,0.9314
+CUST0320,Customer_320,customer320@example.com,9461178244,Premium,Bengaluru,Karnataka,India,2023-02-07,2024-06-28,40,184960.18,221952.22,0.2992
+CUST0321,Customer_321,customer321@example.com,9495521185,At-Risk,Jaipur,Rajasthan,India,2024-04-28,2024-06-29,37,75297.75,90357.3,0.8157
+CUST0322,Customer_322,customer322@example.com,9878810937,At-Risk,Kolkata,West Bengal,India,2023-11-21,2023-12-19,27,146133.68,175360.42,0.7968
+CUST0323,Customer_323,customer323@example.com,9940636753,At-Risk,Bhopal,Madhya Pradesh,India,2023-10-07,2023-10-20,39,118910.26,142692.31,0.9671
+CUST0324,Customer_324,customer324@example.com,9775410705,New,Surat,Gujarat,India,2023-08-15,2023-12-09,4,146089.06,175306.87,0.1705
+CUST0325,Customer_325,customer325@example.com,9714792641,Regular,Bhopal,Madhya Pradesh,India,2023-09-27,2024-04-08,10,205504.49,246605.39,0.2422
+CUST0326,Customer_326,customer326@example.com,9543412542,New,Bhopal,Madhya Pradesh,India,2022-04-23,2022-11-04,2,110539.12,132646.94,0.4188
+CUST0327,Customer_327,customer327@example.com,9890099255,At-Risk,Bhopal,Madhya Pradesh,India,2022-07-28,2023-09-21,33,193855.59,232626.71,0.9205
+CUST0328,Customer_328,customer328@example.com,9811060614,Regular,Bhopal,Madhya Pradesh,India,2022-03-05,2024-02-25,9,129911.46,155893.75,0.5609
+CUST0329,Customer_329,customer329@example.com,9672440825,Premium,Ahmedabad,Gujarat,India,2023-06-23,2024-01-01,21,239193.03,287031.64,0.4597
+CUST0330,Customer_330,customer330@example.com,9364697908,Premium,Kolkata,West Bengal,India,2023-07-14,2024-01-11,17,152714.11,183256.93,0.1923
+CUST0331,Customer_331,customer331@example.com,9928042067,At-Risk,Chennai,Tamil Nadu,India,2023-07-26,2023-12-25,15,235400.64,282480.77,0.9823
+CUST0332,Customer_332,customer332@example.com,9954059995,Premium,Chennai,Tamil Nadu,India,2023-12-23,2024-02-14,32,79601.67,95522.0,0.3488
+CUST0333,Customer_333,customer333@example.com,9523625992,Regular,Bhopal,Madhya Pradesh,India,2022-10-08,2023-07-29,8,143582.46,172298.95,0.5432
+CUST0334,Customer_334,customer334@example.com,9866803374,Regular,Kolkata,West Bengal,India,2024-03-02,2024-06-12,10,72967.94,87561.53,0.2876
+CUST0335,Customer_335,customer335@example.com,9989006374,Premium,Delhi,Delhi,India,2022-12-21,2024-03-17,17,186960.96,224353.15,0.214
+CUST0336,Customer_336,customer336@example.com,9730104453,Premium,Jaipur,Rajasthan,India,2022-10-05,2024-05-02,18,34749.6,41699.52,0.6157
+CUST0337,Customer_337,customer337@example.com,9207586738,Premium,Hyderabad,Telangana,India,2022-09-06,2022-10-27,34,56805.08,68166.1,0.2328
+CUST0338,Customer_338,customer338@example.com,9690936560,Regular,Pune,Maharashtra,India,2022-12-05,2024-04-01,7,170457.4,204548.88,0.1375
+CUST0339,Customer_339,customer339@example.com,9408427014,Premium,Bengaluru,Karnataka,India,2023-02-21,2024-01-21,31,119623.41,143548.09,0.1995
+CUST0340,Customer_340,customer340@example.com,9893158610,Regular,Kolkata,West Bengal,India,2022-10-20,2022-12-19,6,163248.53,195898.24,0.2322
+CUST0341,Customer_341,customer341@example.com,9139019611,At-Risk,Bhopal,Madhya Pradesh,India,2024-05-20,2024-05-22,12,104762.3,125714.76,0.8376
+CUST0342,Customer_342,customer342@example.com,9410812797,At-Risk,Pune,Maharashtra,India,2024-03-17,2024-05-19,12,234183.88,281020.66,0.9621
+CUST0343,Customer_343,customer343@example.com,9459748735,At-Risk,Mumbai,Maharashtra,India,2022-01-10,2022-11-11,37,150894.35,181073.22,0.9285
+CUST0344,Customer_344,customer344@example.com,9244096091,At-Risk,Chennai,Tamil Nadu,India,2023-04-11,2024-03-04,35,131317.47,157580.96,0.8893
+CUST0345,Customer_345,customer345@example.com,9885033297,Regular,Jaipur,Rajasthan,India,2023-04-25,2023-09-11,13,202299.06,242758.87,0.3307
+CUST0346,Customer_346,customer346@example.com,9416779880,Regular,Ahmedabad,Gujarat,India,2023-10-26,2023-12-30,12,4014.01,4816.81,0.3371
+CUST0347,Customer_347,customer347@example.com,9535391971,At-Risk,Surat,Gujarat,India,2023-11-22,2024-06-02,13,44285.98,53143.18,0.8561
+CUST0348,Customer_348,customer348@example.com,9250980852,Regular,Pune,Maharashtra,India,2023-06-12,2023-11-26,6,100507.9,120609.48,0.0954
+CUST0349,Customer_349,customer349@example.com,9909340042,New,Ahmedabad,Gujarat,India,2022-11-28,2023-08-09,1,65565.93,78679.12,0.2355
+CUST0350,Customer_350,customer350@example.com,9801887172,Premium,Chennai,Tamil Nadu,India,2022-12-04,2023-10-09,38,180859.19,217031.03,0.0114
+CUST0351,Customer_351,customer351@example.com,9271494637,New,Kolkata,West Bengal,India,2023-12-11,2024-02-09,4,167112.64,200535.17,0.4654
+CUST0352,Customer_352,customer352@example.com,9416794215,Premium,Pune,Maharashtra,India,2023-12-04,2024-04-10,20,172727.45,207272.94,0.6387
+CUST0353,Customer_353,customer353@example.com,9588529624,Regular,Kolkata,West Bengal,India,2023-09-22,2024-01-13,15,239361.45,287233.74,0.4782
+CUST0354,Customer_354,customer354@example.com,9913198930,At-Risk,Bhopal,Madhya Pradesh,India,2023-09-13,2024-03-22,27,175634.21,210761.05,0.9128
+CUST0355,Customer_355,customer355@example.com,9739750911,Regular,Jaipur,Rajasthan,India,2024-04-01,2024-06-25,14,190583.98,228700.78,0.6803
+CUST0356,Customer_356,customer356@example.com,9705771555,Premium,Delhi,Delhi,India,2023-06-23,2024-02-06,34,176089.65,211307.58,0.0781
+CUST0357,Customer_357,customer357@example.com,9676234459,Premium,Delhi,Delhi,India,2022-03-05,2024-06-30,36,225770.6,270924.72,0.2022
+CUST0358,Customer_358,customer358@example.com,9869784803,Premium,Bengaluru,Karnataka,India,2022-06-18,2023-05-19,34,110739.22,132887.06,0.6803
+CUST0359,Customer_359,customer359@example.com,9241674152,Premium,Surat,Gujarat,India,2023-05-16,2023-07-01,33,111647.93,133977.52,0.0556
+CUST0360,Customer_360,customer360@example.com,9966418765,Premium,Jaipur,Rajasthan,India,2023-03-02,2023-10-21,37,14905.33,17886.4,0.4624
+CUST0361,Customer_361,customer361@example.com,9333969748,Premium,Chennai,Tamil Nadu,India,2024-01-11,2024-01-16,26,63987.08,76784.5,0.003
+CUST0362,Customer_362,customer362@example.com,9164698991,Premium,Surat,Gujarat,India,2022-03-16,2022-05-01,28,86459.95,103751.94,0.0638
+CUST0363,Customer_363,customer363@example.com,9922301213,At-Risk,Delhi,Delhi,India,2023-04-29,2023-05-15,19,102512.3,123014.76,0.769
+CUST0364,Customer_364,customer364@example.com,9581613078,At-Risk,Lucknow,Uttar Pradesh,India,2024-01-17,2024-06-30,27,93928.0,112713.6,0.8913
+CUST0365,Customer_365,customer365@example.com,9227381397,At-Risk,Pune,Maharashtra,India,2023-01-20,2023-04-12,35,33680.96,40417.15,0.8603
+CUST0366,Customer_366,customer366@example.com,9996382881,At-Risk,Bengaluru,Karnataka,India,2023-07-05,2024-01-22,34,32273.1,38727.72,0.9787
+CUST0367,Customer_367,customer367@example.com,9555404004,At-Risk,Mumbai,Maharashtra,India,2024-02-14,2024-02-19,20,116019.47,139223.36,0.7191
+CUST0368,Customer_368,customer368@example.com,9302379343,Premium,Jaipur,Rajasthan,India,2023-01-24,2023-09-16,16,115426.01,138511.21,0.1551
+CUST0369,Customer_369,customer369@example.com,9922543647,New,Bhopal,Madhya Pradesh,India,2024-02-23,2024-03-22,3,202464.81,242957.77,0.4192
+CUST0370,Customer_370,customer370@example.com,9741866641,New,Mumbai,Maharashtra,India,2022-09-04,2023-04-03,5,25673.73,30808.48,0.0336
+CUST0371,Customer_371,customer371@example.com,9351619881,Premium,Lucknow,Uttar Pradesh,India,2023-12-22,2024-01-03,16,185265.0,222318.0,0.4023
+CUST0372,Customer_372,customer372@example.com,9975943821,Regular,Jaipur,Rajasthan,India,2022-08-11,2022-10-07,9,126222.01,151466.41,0.2893
+CUST0373,Customer_373,customer373@example.com,9444311548,Premium,Bhopal,Madhya Pradesh,India,2023-08-13,2024-01-23,37,149680.46,179616.55,0.6725
+CUST0374,Customer_374,customer374@example.com,9165452764,Premium,Hyderabad,Telangana,India,2022-11-06,2023-04-01,34,55650.16,66780.19,0.3005
+CUST0375,Customer_375,customer375@example.com,9469812603,Premium,Jaipur,Rajasthan,India,2023-08-29,2023-11-26,28,139184.74,167021.69,0.0469
+CUST0376,Customer_376,customer376@example.com,9260221190,Premium,Lucknow,Uttar Pradesh,India,2023-11-19,2024-02-24,34,80024.25,96029.1,0.4163
+CUST0377,Customer_377,customer377@example.com,9422913264,At-Risk,Chennai,Tamil Nadu,India,2023-01-21,2023-07-28,35,118642.95,142371.54,0.8493
+CUST0378,Customer_378,customer378@example.com,9698382096,At-Risk,Bhopal,Madhya Pradesh,India,2022-05-28,2023-09-14,4,140815.29,168978.35,0.9678
+CUST0379,Customer_379,customer379@example.com,9184901228,Premium,Jaipur,Rajasthan,India,2022-05-18,2023-06-19,16,64121.41,76945.69,0.3303
+CUST0380,Customer_380,customer380@example.com,9155337035,At-Risk,Ahmedabad,Gujarat,India,2024-05-17,2024-06-09,6,134141.07,160969.28,0.8294
+CUST0381,Customer_381,customer381@example.com,9877716824,At-Risk,Chennai,Tamil Nadu,India,2023-01-22,2023-03-03,5,47446.74,56936.09,0.7617
+CUST0382,Customer_382,customer382@example.com,9425545658,At-Risk,Lucknow,Uttar Pradesh,India,2023-07-27,2023-11-15,31,52617.83,63141.4,0.907
+CUST0383,Customer_383,customer383@example.com,9360482447,At-Risk,Mumbai,Maharashtra,India,2022-08-05,2023-02-15,8,186846.37,224215.64,0.7543
+CUST0384,Customer_384,customer384@example.com,9932701695,Premium,Bhopal,Madhya Pradesh,India,2023-09-11,2023-12-24,26,228824.05,274588.86,0.5521
+CUST0385,Customer_385,customer385@example.com,9486165467,Premium,Chennai,Tamil Nadu,India,2023-01-25,2024-05-16,35,162355.97,194827.16,0.3084
+CUST0386,Customer_386,customer386@example.com,9604111500,At-Risk,Jaipur,Rajasthan,India,2024-06-22,2024-06-29,30,25102.75,30123.3,0.9813
+CUST0387,Customer_387,customer387@example.com,9337591250,Premium,Kolkata,West Bengal,India,2022-07-28,2023-08-11,21,103775.58,124530.7,0.5625
+CUST0388,Customer_388,customer388@example.com,9873106931,Premium,Bhopal,Madhya Pradesh,India,2022-05-30,2022-06-15,17,138551.24,166261.49,0.584
+CUST0389,Customer_389,customer389@example.com,9994816400,Regular,Pune,Maharashtra,India,2022-10-30,2023-04-04,13,82801.39,99361.67,0.3798
+CUST0390,Customer_390,customer390@example.com,9876914430,At-Risk,Hyderabad,Telangana,India,2023-05-27,2024-03-03,22,64703.03,77643.64,0.8216
+CUST0391,Customer_391,customer391@example.com,9281747678,At-Risk,Lucknow,Uttar Pradesh,India,2024-01-28,2024-06-01,30,42474.29,50969.15,0.795
+CUST0392,Customer_392,customer392@example.com,9789137659,At-Risk,Bengaluru,Karnataka,India,2024-01-08,2024-05-26,32,46419.92,55703.9,0.8894
+CUST0393,Customer_393,customer393@example.com,9920702588,New,Mumbai,Maharashtra,India,2023-06-21,2023-07-08,5,236324.43,283589.32,0.6682
+CUST0394,Customer_394,customer394@example.com,9334848459,Regular,Mumbai,Maharashtra,India,2023-02-27,2023-05-08,15,17458.0,20949.6,0.151
+CUST0395,Customer_395,customer395@example.com,9761982621,New,Jaipur,Rajasthan,India,2023-04-12,2023-10-20,4,154649.89,185579.87,0.6668
+CUST0396,Customer_396,customer396@example.com,9112724887,New,Ahmedabad,Gujarat,India,2023-11-07,2024-03-10,2,2149.78,2579.74,0.5516
+CUST0397,Customer_397,customer397@example.com,9639250352,Premium,Mumbai,Maharashtra,India,2023-06-27,2024-06-30,18,134166.66,160999.99,0.2867
+CUST0398,Customer_398,customer398@example.com,9259877461,Regular,Bhopal,Madhya Pradesh,India,2023-11-22,2024-03-11,12,27200.6,32640.72,0.0963
+CUST0399,Customer_399,customer399@example.com,9953556386,Premium,Hyderabad,Telangana,India,2022-07-16,2024-04-10,34,63478.34,76174.01,0.3544
+CUST0400,Customer_400,customer400@example.com,9848651792,Premium,Pune,Maharashtra,India,2022-03-22,2023-04-08,26,115019.94,138023.93,0.2432
+CUST0401,Customer_401,customer401@example.com,9693458652,New,Hyderabad,Telangana,India,2022-11-04,2023-01-25,3,23828.38,28594.06,0.3793
+CUST0402,Customer_402,customer402@example.com,9565906941,New,Ahmedabad,Gujarat,India,2022-02-27,2023-12-11,1,175859.86,211031.83,0.0827
+CUST0403,Customer_403,customer403@example.com,9667106600,At-Risk,Lucknow,Uttar Pradesh,India,2024-03-14,2024-04-25,37,244343.64,293212.37,0.9738
+CUST0404,Customer_404,customer404@example.com,9179830621,Premium,Mumbai,Maharashtra,India,2022-08-24,2023-03-28,37,119137.32,142964.78,0.0466
+CUST0405,Customer_405,customer405@example.com,9437675369,Premium,Lucknow,Uttar Pradesh,India,2022-10-15,2024-04-23,37,164698.26,197637.91,0.1794
+CUST0406,Customer_406,customer406@example.com,9527667092,At-Risk,Mumbai,Maharashtra,India,2022-08-01,2024-03-24,10,188187.49,225824.99,0.7127
+CUST0407,Customer_407,customer407@example.com,9517853724,At-Risk,Delhi,Delhi,India,2022-11-03,2023-04-18,37,60497.81,72597.37,0.8347
+CUST0408,Customer_408,customer408@example.com,9840141559,Premium,Lucknow,Uttar Pradesh,India,2023-07-08,2023-12-24,25,189024.51,226829.41,0.14
+CUST0409,Customer_409,customer409@example.com,9181623972,Premium,Bhopal,Madhya Pradesh,India,2022-03-22,2023-08-16,23,13897.26,16676.71,0.4371
+CUST0410,Customer_410,customer410@example.com,9583774585,Premium,Kolkata,West Bengal,India,2023-09-12,2024-04-02,21,7891.6,9469.92,0.2733
+CUST0411,Customer_411,customer411@example.com,9829816799,Premium,Ahmedabad,Gujarat,India,2022-08-22,2023-08-21,36,235315.14,282378.17,0.4318
+CUST0412,Customer_412,customer412@example.com,9364623437,Regular,Surat,Gujarat,India,2023-11-08,2024-02-13,6,193155.77,231786.92,0.2954
+CUST0413,Customer_413,customer413@example.com,9780645895,At-Risk,Bhopal,Madhya Pradesh,India,2022-03-17,2022-06-09,18,38978.13,46773.76,0.7117
+CUST0414,Customer_414,customer414@example.com,9430999662,Premium,Bengaluru,Karnataka,India,2024-01-28,2024-05-06,21,90494.71,108593.65,0.0915
+CUST0415,Customer_415,customer415@example.com,9581942228,Regular,Ahmedabad,Gujarat,India,2023-01-04,2023-10-07,7,33560.5,40272.6,0.1874
+CUST0416,Customer_416,customer416@example.com,9695088987,Premium,Jaipur,Rajasthan,India,2023-07-23,2024-04-10,27,26271.59,31525.91,0.0896
+CUST0417,Customer_417,customer417@example.com,9936626463,Premium,Delhi,Delhi,India,2023-09-04,2024-02-17,25,3578.98,4294.78,0.4138
+CUST0418,Customer_418,customer418@example.com,9508807900,Premium,Delhi,Delhi,India,2024-01-13,2024-06-04,16,143204.13,171844.96,0.1696
+CUST0419,Customer_419,customer419@example.com,9279537578,Premium,Bengaluru,Karnataka,India,2022-05-23,2023-02-22,20,67467.5,80961.0,0.1459
+CUST0420,Customer_420,customer420@example.com,9370260533,Premium,Pune,Maharashtra,India,2022-10-10,2023-12-15,20,121315.71,145578.85,0.0769
+CUST0421,Customer_421,customer421@example.com,9214860711,Premium,Hyderabad,Telangana,India,2024-01-09,2024-06-17,32,148654.7,178385.64,0.1955
+CUST0422,Customer_422,customer422@example.com,9963370520,Premium,Bengaluru,Karnataka,India,2022-11-08,2022-11-14,26,83388.2,100065.84,0.6202
+CUST0423,Customer_423,customer423@example.com,9738224541,At-Risk,Kolkata,West Bengal,India,2023-03-27,2023-09-14,28,203961.13,244753.36,0.8595
+CUST0424,Customer_424,customer424@example.com,9437351729,Premium,Bengaluru,Karnataka,India,2022-11-04,2023-09-28,39,236846.09,284215.31,0.2009
+CUST0425,Customer_425,customer425@example.com,9627215082,Premium,Bengaluru,Karnataka,India,2023-02-12,2024-06-21,21,73216.31,87859.57,0.695
+CUST0426,Customer_426,customer426@example.com,9521910884,At-Risk,Surat,Gujarat,India,2024-03-11,2024-04-11,21,94325.8,113190.96,0.8165
+CUST0427,Customer_427,customer427@example.com,9831983367,Regular,Kolkata,West Bengal,India,2022-04-27,2023-11-25,13,148260.65,177912.78,0.5456
+CUST0428,Customer_428,customer428@example.com,9956508307,Premium,Jaipur,Rajasthan,India,2022-01-28,2024-02-11,30,235772.24,282926.69,0.2096
+CUST0429,Customer_429,customer429@example.com,9539312437,At-Risk,Chennai,Tamil Nadu,India,2024-05-01,2024-06-14,5,204831.91,245798.29,0.7957
+CUST0430,Customer_430,customer430@example.com,9867979226,Premium,Lucknow,Uttar Pradesh,India,2023-05-27,2023-08-06,20,60884.28,73061.14,0.6587
+CUST0431,Customer_431,customer431@example.com,9725179752,New,Pune,Maharashtra,India,2024-03-19,2024-05-06,5,112542.15,135050.58,0.5979
+CUST0432,Customer_432,customer432@example.com,9486041850,At-Risk,Pune,Maharashtra,India,2023-07-02,2024-03-17,27,136139.48,163367.38,0.7907
+CUST0433,Customer_433,customer433@example.com,9925658123,Premium,Bhopal,Madhya Pradesh,India,2024-04-11,2024-06-18,39,159726.0,191671.2,0.085
+CUST0434,Customer_434,customer434@example.com,9704753177,Premium,Hyderabad,Telangana,India,2023-11-05,2024-04-23,23,42001.45,50401.74,0.6127
+CUST0435,Customer_435,customer435@example.com,9954946593,Premium,Lucknow,Uttar Pradesh,India,2023-11-25,2024-05-08,26,241719.38,290063.26,0.3316
+CUST0436,Customer_436,customer436@example.com,9657054862,Regular,Pune,Maharashtra,India,2022-04-19,2022-04-29,7,65055.22,78066.26,0.5107
+CUST0437,Customer_437,customer437@example.com,9929296154,Regular,Jaipur,Rajasthan,India,2023-08-18,2024-06-07,15,111721.75,134066.1,0.3911
+CUST0438,Customer_438,customer438@example.com,9212259020,Regular,Lucknow,Uttar Pradesh,India,2023-08-26,2024-05-08,10,86569.36,103883.23,0.0246
+CUST0439,Customer_439,customer439@example.com,9252122560,At-Risk,Chennai,Tamil Nadu,India,2023-03-02,2024-06-15,6,29459.3,35351.16,0.9407
+CUST0440,Customer_440,customer440@example.com,9473984594,Premium,Kolkata,West Bengal,India,2022-11-16,2023-11-02,30,196175.36,235410.43,0.5211
+CUST0441,Customer_441,customer441@example.com,9969930526,Premium,Ahmedabad,Gujarat,India,2022-04-10,2023-07-02,29,80067.91,96081.49,0.3003
+CUST0442,Customer_442,customer442@example.com,9276473863,Premium,Bhopal,Madhya Pradesh,India,2022-04-28,2022-05-21,22,162168.49,194602.19,0.6771
+CUST0443,Customer_443,customer443@example.com,9557810637,Regular,Bhopal,Madhya Pradesh,India,2022-09-07,2024-02-17,12,138201.62,165841.94,0.331
+CUST0444,Customer_444,customer444@example.com,9524753348,Regular,Ahmedabad,Gujarat,India,2022-08-26,2023-10-14,12,47003.54,56404.25,0.6573
+CUST0445,Customer_445,customer445@example.com,9856704108,Premium,Mumbai,Maharashtra,India,2024-01-26,2024-03-16,29,148254.69,177905.63,0.3888
+CUST0446,Customer_446,customer446@example.com,9676480186,At-Risk,Hyderabad,Telangana,India,2022-07-30,2023-05-11,5,144548.3,173457.96,0.7995
+CUST0447,Customer_447,customer447@example.com,9625579419,Regular,Bengaluru,Karnataka,India,2023-01-10,2023-12-09,13,114658.83,137590.6,0.2624
+CUST0448,Customer_448,customer448@example.com,9222655758,Premium,Jaipur,Rajasthan,India,2023-10-17,2024-03-25,39,97465.5,116958.6,0.3925
+CUST0449,Customer_449,customer449@example.com,9959652076,Premium,Kolkata,West Bengal,India,2022-12-27,2024-04-08,40,43545.61,52254.73,0.6736
+CUST0450,Customer_450,customer450@example.com,9225572934,Regular,Chennai,Tamil Nadu,India,2023-09-22,2023-11-04,9,78639.84,94367.81,0.2386
+CUST0451,Customer_451,customer451@example.com,9717193289,Premium,Bengaluru,Karnataka,India,2023-01-18,2023-06-11,33,97421.59,116905.91,0.5964
+CUST0452,Customer_452,customer452@example.com,9792842747,Premium,Pune,Maharashtra,India,2023-03-10,2023-06-13,32,159057.66,190869.19,0.6934
+CUST0453,Customer_453,customer453@example.com,9584258607,Premium,Bengaluru,Karnataka,India,2023-07-23,2023-10-16,32,72564.28,87077.14,0.1871
+CUST0454,Customer_454,customer454@example.com,9512256916,New,Surat,Gujarat,India,2022-02-24,2023-02-26,1,121409.93,145691.92,0.1951
+CUST0455,Customer_455,customer455@example.com,9862509565,Premium,Jaipur,Rajasthan,India,2023-06-02,2024-05-01,32,102579.02,123094.82,0.4917
+CUST0456,Customer_456,customer456@example.com,9336791759,At-Risk,Ahmedabad,Gujarat,India,2023-05-16,2023-08-09,6,141566.75,169880.1,0.7959
+CUST0457,Customer_457,customer457@example.com,9591045102,Regular,Chennai,Tamil Nadu,India,2022-02-03,2022-11-11,15,134633.35,161560.02,0.1682
+CUST0458,Customer_458,customer458@example.com,9387643522,Premium,Surat,Gujarat,India,2024-01-31,2024-06-05,36,127946.09,153535.31,0.5727
+CUST0459,Customer_459,customer459@example.com,9871999153,Premium,Jaipur,Rajasthan,India,2024-04-23,2024-06-08,35,205741.43,246889.72,0.0416
+CUST0460,Customer_460,customer460@example.com,9906751081,At-Risk,Ahmedabad,Gujarat,India,2023-07-14,2023-11-02,28,26052.9,31263.48,0.8301
+CUST0461,Customer_461,customer461@example.com,9193397288,At-Risk,Hyderabad,Telangana,India,2022-11-01,2022-12-04,29,66072.4,79286.88,0.8622
+CUST0462,Customer_462,customer462@example.com,9839951555,At-Risk,Ahmedabad,Gujarat,India,2024-06-05,2024-06-08,16,52864.6,63437.52,0.7376
+CUST0463,Customer_463,customer463@example.com,9249502403,Premium,Kolkata,West Bengal,India,2024-05-31,2024-06-22,40,158376.27,190051.52,0.166
+CUST0464,Customer_464,customer464@example.com,9740871060,New,Hyderabad,Telangana,India,2024-04-13,2024-05-09,4,142733.55,171280.26,0.5323
+CUST0465,Customer_465,customer465@example.com,9652348887,Premium,Jaipur,Rajasthan,India,2022-06-22,2023-05-19,19,72688.64,87226.37,0.2673
+CUST0466,Customer_466,customer466@example.com,9163657733,At-Risk,Lucknow,Uttar Pradesh,India,2024-04-14,2024-04-26,9,240711.61,288853.93,0.7857
+CUST0467,Customer_467,customer467@example.com,9257027702,Regular,Chennai,Tamil Nadu,India,2024-06-06,2024-06-26,9,175505.92,210607.1,0.1327
+CUST0468,Customer_468,customer468@example.com,9388532840,Premium,Bhopal,Madhya Pradesh,India,2022-11-26,2023-08-06,26,122619.95,147143.94,0.5774
+CUST0469,Customer_469,customer469@example.com,9925583165,At-Risk,Lucknow,Uttar Pradesh,India,2023-03-01,2023-09-09,29,19341.31,23209.57,0.7946
+CUST0470,Customer_470,customer470@example.com,9588225728,At-Risk,Delhi,Delhi,India,2023-02-17,2023-11-07,18,173828.55,208594.26,0.8773
+CUST0471,Customer_471,customer471@example.com,9813118992,Regular,Ahmedabad,Gujarat,India,2022-12-02,2022-12-04,6,182867.52,219441.02,0.4584
+CUST0472,Customer_472,customer472@example.com,9985673417,At-Risk,Bhopal,Madhya Pradesh,India,2023-01-02,2023-03-07,35,99730.11,119676.13,0.9681
+CUST0473,Customer_473,customer473@example.com,9720551525,Premium,Hyderabad,Telangana,India,2023-05-22,2023-10-06,21,207171.73,248606.08,0.3378
+CUST0474,Customer_474,customer474@example.com,9149330844,At-Risk,Bengaluru,Karnataka,India,2023-08-03,2024-04-07,22,223591.59,268309.91,0.7623
+CUST0475,Customer_475,customer475@example.com,9573827182,At-Risk,Delhi,Delhi,India,2023-10-04,2024-05-26,2,31497.18,37796.62,0.8577
+CUST0476,Customer_476,customer476@example.com,9797929178,At-Risk,Ahmedabad,Gujarat,India,2022-01-01,2023-03-15,13,248925.67,298710.8,0.9094
+CUST0477,Customer_477,customer477@example.com,9499264207,Regular,Chennai,Tamil Nadu,India,2022-06-12,2023-03-19,6,163819.7,196583.64,0.2504
+CUST0478,Customer_478,customer478@example.com,9851019450,New,Lucknow,Uttar Pradesh,India,2023-10-27,2023-12-08,4,99387.22,119264.66,0.3055
+CUST0479,Customer_479,customer479@example.com,9611967311,Regular,Hyderabad,Telangana,India,2023-03-16,2024-02-14,6,176072.66,211287.19,0.0011
+CUST0480,Customer_480,customer480@example.com,9108657116,Regular,Delhi,Delhi,India,2022-05-16,2024-01-13,15,130101.34,156121.61,0.4451
+CUST0481,Customer_481,customer481@example.com,9345829826,Premium,Bhopal,Madhya Pradesh,India,2022-12-18,2023-04-20,28,173660.73,208392.88,0.4777
+CUST0482,Customer_482,customer482@example.com,9421322967,Regular,Pune,Maharashtra,India,2022-04-02,2024-04-19,7,26248.78,31498.54,0.3676
+CUST0483,Customer_483,customer483@example.com,9755325292,Regular,Bengaluru,Karnataka,India,2023-01-27,2023-06-12,10,17568.7,21082.44,0.5633
+CUST0484,Customer_484,customer484@example.com,9262536735,Premium,Lucknow,Uttar Pradesh,India,2022-06-18,2023-09-11,23,180746.79,216896.15,0.6281
+CUST0485,Customer_485,customer485@example.com,9907932366,Regular,Pune,Maharashtra,India,2023-09-23,2024-05-06,14,22128.66,26554.39,0.1005
+CUST0486,Customer_486,customer486@example.com,9250141520,Premium,Delhi,Delhi,India,2023-08-27,2024-03-10,23,240830.55,288996.66,0.3145
+CUST0487,Customer_487,customer487@example.com,9752398123,Premium,Hyderabad,Telangana,India,2022-10-11,2023-01-05,16,138572.46,166286.95,0.6
+CUST0488,Customer_488,customer488@example.com,9423893509,New,Chennai,Tamil Nadu,India,2024-03-08,2024-06-04,2,212049.08,254458.9,0.6584
+CUST0489,Customer_489,customer489@example.com,9793819512,Premium,Hyderabad,Telangana,India,2023-06-15,2024-04-20,33,47567.31,57080.77,0.3918
+CUST0490,Customer_490,customer490@example.com,9636422667,Premium,Mumbai,Maharashtra,India,2024-03-13,2024-06-22,16,123974.49,148769.39,0.1127
+CUST0491,Customer_491,customer491@example.com,9487726245,Premium,Lucknow,Uttar Pradesh,India,2023-09-01,2023-10-07,34,222236.77,266684.12,0.0121
+CUST0492,Customer_492,customer492@example.com,9285510711,Premium,Kolkata,West Bengal,India,2022-05-16,2023-06-16,37,105505.45,126606.54,0.5464
+CUST0493,Customer_493,customer493@example.com,9331652222,New,Ahmedabad,Gujarat,India,2024-02-28,2024-03-08,2,147047.19,176456.63,0.0138
+CUST0494,Customer_494,customer494@example.com,9637997228,Premium,Mumbai,Maharashtra,India,2022-03-03,2024-05-19,26,126899.35,152279.22,0.6286
+CUST0495,Customer_495,customer495@example.com,9761475488,Premium,Pune,Maharashtra,India,2023-03-10,2024-03-03,26,21065.74,25278.89,0.5366
+CUST0496,Customer_496,customer496@example.com,9967647911,At-Risk,Bengaluru,Karnataka,India,2022-10-12,2023-01-05,20,20215.88,24259.06,0.9209
+CUST0497,Customer_497,customer497@example.com,9797759882,At-Risk,Bengaluru,Karnataka,India,2023-07-04,2023-12-18,26,146816.07,176179.28,0.7632
+CUST0498,Customer_498,customer498@example.com,9356234948,At-Risk,Lucknow,Uttar Pradesh,India,2023-10-21,2023-11-06,20,174819.63,209783.56,0.73
+CUST0499,Customer_499,customer499@example.com,9159086532,Premium,Mumbai,Maharashtra,India,2022-09-08,2022-12-05,28,29438.65,35326.38,0.6123
+CUST0500,Customer_500,customer500@example.com,9853229478,At-Risk,Chennai,Tamil Nadu,India,2023-11-14,2024-05-21,12,30301.03,36361.24,0.7079
